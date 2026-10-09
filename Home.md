@@ -12,3 +12,4 @@
 260928 | [04주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/04%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 하드웨어 및 OS 이해
 . | [04주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/04%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 효율적인 파일 관리 및 메타데이터 검색 활용
 . | [04주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/04%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 시스템 보안, 안정성 관리 및 파일 관리 체계 구축
+261005 | [05주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/05%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) |
