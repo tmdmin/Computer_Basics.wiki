@@ -15,3 +15,13 @@
 261005 | [05주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/05%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 알고리즘의 이해와 표현
 . | [05주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/05%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 기본 제어 구조와 알고리즘 실행
 . | [05주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/05%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 컴퓨팅 사고력 학습 정리
+261012 | [06주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/06%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 네트워크의 기본 개념
+. | [06주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/06%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 데이터 전송과 통신 프로토콜
+. | [06주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/06%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 네트워크 연결, 보안, 성능 및 문제 해결
+261019 | [07주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/07%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 클라우드 컴퓨팅
+. | [07주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/07%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 모바일 컴퓨팅과 사물인터넷(IoT)
+. | [07주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/07%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 정보보안과 개인정보 보호
+261026 | 08주차 | 중간고사
+261102 | [09주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/09%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 데이터의 이해와 표현
+. | [09주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/09%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 데이터베이스의 이해와 활용
+. | [09주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/09%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 데이터 품질 관리와 활용
