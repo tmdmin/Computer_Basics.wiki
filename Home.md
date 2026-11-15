@@ -25,3 +25,6 @@
 261102 | [09주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/09%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 데이터의 이해와 표현
 . | [09주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/09%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 데이터베이스의 이해와 활용
 . | [09주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/09%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 데이터 품질 관리와 활용
+261109 | [10주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/10%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C) | 인공지능의 기초 이해
+. | [10주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/10%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C) | 머신러닝 모델의 학습과 평가
+. | [10주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/10%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C) | 딥러닝의 원리와 활용
