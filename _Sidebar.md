@@ -1,7 +1,7 @@
 * [Home](https://github.com/tmdmin/Computer_Basics/wiki)
 * [01주차](https://github.com/tmdmin/Computer_Basics/wiki/01%EC%A3%BC%EC%B0%A8)
 <details>
-<summary>클릭해서 펼치기</summary>
+<summary>2주차</summary>
 
 * [02주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/02%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
 * [02주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/02%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C)
