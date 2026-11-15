@@ -1,8 +1,14 @@
 * [Home](https://github.com/tmdmin/Computer_Basics/wiki)
 * [01주차](https://github.com/tmdmin/Computer_Basics/wiki/01%EC%A3%BC%EC%B0%A8)
+<details>
+<summary>클릭해서 펼치기</summary>
+
 * [02주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/02%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
 * [02주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/02%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C)
 * [02주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/02%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C)
+
+</details>
+
 * [03주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/03%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
 * [03주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/03%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C)
 * [03주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/03%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C)
