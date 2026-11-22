@@ -80,6 +80,6 @@
 <summary>11주차 | 261109</summary>
 
 * [11주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/11%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
-* [11주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/11%EC%A3%BC%EC%B0%A8_2%EC%B0%A8)
+* [11주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/11%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C)
 
 </details>
