@@ -85,6 +85,7 @@
 
 </details>
 
+<details>
 <summary>12주차 | 261123</summary>
 
 * [12주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/12%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
