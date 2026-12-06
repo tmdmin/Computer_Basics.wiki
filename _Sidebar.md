@@ -93,3 +93,10 @@
 * [12주차_3차시](https://github.com/tmdmin/Computer_Basics/wiki/12%EC%A3%BC%EC%B0%A8_3%EC%B0%A8%EC%8B%9C)
 
 </details>
+
+<details>
+<summary>13주차 | 261123</summary>
+
+* [13주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/13%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
+
+</details>
