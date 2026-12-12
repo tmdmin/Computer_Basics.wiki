@@ -1,6 +1,6 @@
 * [Home](https://github.com/tmdmin/Computer_Basics/wiki)
 
-* [01주차](https://github.com/tmdmin/Computer_Basics/wiki/01%EC%A3%BC%EC%B0%A8)
+* [01주차 | 260907](https://github.com/tmdmin/Computer_Basics/wiki/01%EC%A3%BC%EC%B0%A8)
 
 <details>
 <summary>02주차 | 260914</summary>
