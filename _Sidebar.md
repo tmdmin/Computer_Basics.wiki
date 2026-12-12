@@ -106,5 +106,5 @@
 <details>
 <summary>14주차 | 261207</summary>
 
-* [14주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/14%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C0)
+* [14주차_1차시](https://github.com/tmdmin/Computer_Basics/wiki/14%EC%A3%BC%EC%B0%A8_1%EC%B0%A8%EC%8B%9C)
 * [14주차_2차시](https://github.com/tmdmin/Computer_Basics/wiki/14%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C)
